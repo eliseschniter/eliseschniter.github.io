@@ -316,6 +316,12 @@ address {
 
 address.home {
 	text-align: center;
+	background-color: #FFF9F5; 
+  color: #69490f;            
+  padding: 2px 6px;             
+  border-radius: 8px;
+  width: 40%;
+  margin: 0 auto; 
 
 }
 
