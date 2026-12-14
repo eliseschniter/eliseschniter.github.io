@@ -182,7 +182,7 @@ h3 {
 
 h4 {
 	font-family: serif;
-	margin: 1.3em;
+	margin: 1.1em;
 	font-weight: bold;
 }
 
@@ -218,12 +218,13 @@ article {
 
 	margin-left: 4em;
 	margin-right: 4em;
+	padding-top: 2em ;
 	max-width: 30em;
 	margin: auto;
 }
 
 p {
-	margin: 1.3em;
+	padding-left: 1.3em ;
 	font-family: serif;
 	font-size: .9em;
 	max-width: 95%;
@@ -245,7 +246,8 @@ ul li p.price {
 	color: #76a881;
 	font-style: bold ;
 	text-align: right;
-	margin: _;
+	margin-top: 1em;
+	padding-right: 1.3em;
 }
 
 nav ul li {
@@ -286,7 +288,9 @@ p.slogan {
 	font-family: "sacre-bleu-mvb", sans-serif;
 	font-weight: 500;
 	font-style: normal;
-	margin: 1em .5em;
+	margin: auto;
+	padding-top: .7em;
+	padding-bottom: .7em;
 	text-align: center;
 	color: #69490f;
 
@@ -369,11 +373,6 @@ footer p {
 	top: 0;
 }
 
-.card:hover {
-	transition: all 0.1s ease-in;
-	top: -2px;
-	box-shadow: 0 4px 5px rgba(0, 0, 0, 0.2);
-}
 
 .cardphoto {
 	max-height: 250px;
@@ -399,6 +398,7 @@ footer p {
 .card p {
 	font-size: 1rem;
 	line-height: 1.5;
+	padding-top: .7em;
 
 }
 
